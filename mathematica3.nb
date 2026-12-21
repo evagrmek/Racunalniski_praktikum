@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       154,          7]
-NotebookDataLength[    227730,       4501]
-NotebookOptionsPosition[    218494,       4336]
-NotebookOutlinePosition[    218937,       4353]
-CellTagsIndexPosition[    218894,       4350]
+NotebookDataLength[    241440,       4794]
+NotebookOptionsPosition[    231876,       4624]
+NotebookOutlinePosition[    232319,       4641]
+CellTagsIndexPosition[    232276,       4638]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -3971,12 +3971,12 @@ Cell[BoxData[
 Cell[BoxData[
  TagBox[
   StyleBox[
-   DynamicModuleBox[{$CellContext`t$$ = 0.629, Typeset`show$$ = True, 
+   DynamicModuleBox[{$CellContext`t$$ = 0.596, Typeset`show$$ = True, 
     Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
     Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
     "\"untitled\"", Typeset`specs$$ = {{
       Hold[$CellContext`t$$], 0.3, 0.7, ControlType -> Manipulator}}, 
-    Typeset`size$$ = {360., {153.71452777879352`, 159.4464615827896}}, 
+    Typeset`size$$ = {360., {153.58004314542399`, 159.31197694942006`}}, 
     Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
     Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
     DynamicBox[Manipulate`ManipulateBoxes[
@@ -3994,7 +3994,7 @@ Cell[BoxData[
            $CellContext`skok2[$CellContext`p$, $CellContext`t$$]], {0., 0.}, 
           5000]]], "Specifications" :> {{$CellContext`t$$, 0.3, 0.7}}, 
       "Options" :> {}, "DefaultOptions" :> {}],
-     ImageSizeCache->{402.6, {196.57536762254352`, 202.3073014265396}},
+     ImageSizeCache->{402.6, {196.44088298917399`, 202.17281679317006`}},
      SingleEvaluation->True],
     Deinitialization:>None,
     DynamicModuleValues:>{},
@@ -4130,24 +4130,235 @@ Cell[BoxData[
  RowBox[{"ListLinePlot", "[", 
   RowBox[{"NestList", "[", 
    RowBox[{
-    FormBox[
-     TagBox[
-      RowBox[{"x", "\[Function]", 
-       RowBox[{"r", " ", "x", " ", 
-        RowBox[{"(", 
-         RowBox[{"1", "-", "x"}], ")"}]}]}],
-      HoldForm],
-     TraditionalForm], ",", "0.2", ",", "50"}], "]"}], "]"}]], "Input",
+    RowBox[{"x", "|->", 
+     RowBox[{"r", " ", "x", " ", 
+      RowBox[{"(", 
+       RowBox[{"1", "-", "x"}], ")"}]}]}], ",", "0.2", ",", "50"}], "]"}], 
+  "]"}]], "Input",
  CellChangeTimes->{{4.0068522414950066`*^9, 4.0068522615662785`*^9}, {
-  4.006852355228716*^9, 4.006852378917822*^9}},
- CellLabel->"In[89]:=",ExpressionUUID->"d492a257-46b1-cb4e-af06-0283fa4eb2a5"],
+  4.006852355228716*^9, 4.006852378917822*^9}, {4.0068524158854713`*^9, 
+  4.006852422507864*^9}, {4.0068525546552696`*^9, 4.0068525679738674`*^9}, {
+  4.006852772333414*^9, 4.00685281475206*^9}},
+ CellLabel->
+  "In[101]:=",ExpressionUUID->"d492a257-46b1-cb4e-af06-0283fa4eb2a5"],
 
 Cell[BoxData[
- GraphicsBox[{{}, GraphicsComplexBox[{{1., 0.2}, {1., 0.2}}, {}], {{}, {}}},
+ GraphicsBox[{{}, 
+   InterpretationBox[{
+     TagBox[{{}, {}, 
+       TagBox[
+        {RGBColor[0.24, 0.6, 0.8], PointSize[
+          NCache[
+           Rational[1, 60], 0.016666666666666666`]], AbsoluteThickness[2], 
+         LineBox[CompressedData["
+1:eJxTTMoPSmViYGDQBGIQ7T6jUu6HiJrDvRaLFu6LT+wZwEDDQUvsRkxJFIyv
+5WArVDHv0V4YX8dhyY6NCw/mwfh6Diva/kq4r4PxDRy+3C+5OL8axjd0OB40
+wcV2CYxv5FDc9Z7zQjOMb+zwWvHw01NzYXwThxIVsS8cnTC+qcN7/1smK2bC
++GYOTT/P7onrgfHNHVQTns1inA7jWzhsfxiV09AH41s6sK2acddvKoxv5fBE
+tzP2bj+Mb+0gLLO12GIKjG/jsOlAxsQ9E2B8W4fopRGGbZNhfDuHvOspcd4T
+YXx7hynBDcIicHkHB5n8A3uXweQbHBwuzs1kPz0JJu/oUHVH0ewhXN7RYfJ9
+drc5cHknh+xdXAvZYPwGJ4dCS9HIOri8s0PgdcPJcnB5Zwfn2luG2XB5F4dD
+ZZHPdOHyLg7tDJvex8HlXR2K1WW2msPlXR1KptuIh8Pl3Ry2sPz8bQuXd3P4
+dfacYBBc3t3hxdMoBie4vLtDa4fCbT+4vIeDLEfLJBe4vIdD/p3ZZ3zg8p4O
+15bvMXeDy3s6BF1fVO0N5AMAyNzHaQ==
+          "]], 
+         LineBox[{{2.756488528129748, 0.6329075831445204}, {
+          2.8285365177983524`, 0.6505181868016299}}], 
+         LineBox[{{3.43607121850475, 0.6505181868016299}, {3.619305888897465, 
+          0.6329075831445204}}], 
+         LineBox[{{4.47086789858909, 0.6329075831445204}, {4.697504774968941, 
+          0.6505181868016299}}], 
+         LineBox[{{5.399618989150627, 0.6505181868016299}, {
+          5.6990233828360894`, 0.6329075831445204}}], 
+         LineBox[{{6.3716504808333525`, 0.6329075831445204}, {
+          6.741359556326819, 0.6505181868016299}}], 
+         LineBox[{{7.332220884286661, 0.6505181868016299}, {7.807108238502794,
+           0.6329075831445204}}], 
+         LineBox[{{8.238709900902501, 0.6329075831445204}, {8.826398625319202,
+           0.6505181868016299}}], 
+         LineBox[{{9.220270180418776, 0.6505181868016299}, {9.965945735093202,
+           0.6329075831445204}}], 
+         LineBox[{{10.04225586892575, 0.6329075831445204}, {10.96751937367897,
+           0.6505181868016299}}]},
+        Annotation[#, "Charting`Private`Tag#1"]& ]},
+      {"WolframDynamicHighlight", <|
+       "Label" -> {"XYLabel"}, "Ball" -> {"InterpolatedBall"}|>}], 
+     StyleBox[
+      DynamicBox[(Charting`HighlightActionBox["DynamicHighlight", {}, 
+        Slot["HighlightElements"], 
+        Slot["LayoutOptions"], 
+        Slot["Meta"], 
+        Charting`HighlightActionFunction["DynamicHighlight", {{{}, {}, 
+           Annotation[{
+             Hue[0.67, 0.6, 0.6], 
+             Directive[
+              PointSize[
+               Rational[1, 60]], 
+              RGBColor[0.24, 0.6, 0.8], 
+              AbsoluteThickness[2]], 
+             Line[CompressedData["
+1:eJxTTMoPSmViYGDQBGIQ7T6jUu6HiJrDvRaLFu6LT+wZwEDDQUvsRkxJFIyv
+5WArVDHv0V4YX8dhyY6NCw/mwfh6Diva/kq4r4PxDRy+3C+5OL8axjd0OB40
+wcV2CYxv5FDc9Z7zQjOMb+zwWvHw01NzYXwThxIVsS8cnTC+qcN7/1smK2bC
++GYOTT/P7onrgfHNHVQTns1inA7jWzhsfxiV09AH41s6sK2acddvKoxv5fBE
+tzP2bj+Mb+0gLLO12GIKjG/jsOlAxsQ9E2B8W4fopRGGbZNhfDuHvOspcd4T
+YXx7hynBDcIicHkHB5n8A3uXweQbHBwuzs1kPz0JJu/oUHVH0ewhXN7RYfJ9
+drc5cHknh+xdXAvZYPwGJ4dCS9HIOri8s0PgdcPJcnB5Zwfn2luG2XB5F4dD
+ZZHPdOHyLg7tDJvex8HlXR2K1WW2msPlXR1KptuIh8Pl3Ry2sPz8bQuXd3P4
+dfacYBBc3t3hxdMoBie4vLtDa4fCbT+4vIeDLEfLJBe4vIdD/p3ZZ3zg8p4O
+15bvMXeDy3s6BF1fVO0N5AMAyNzHaQ==
+              "]], 
+             
+             Line[{{2.756488528129748, 0.6329075831445204}, {
+              2.8285365177983524`, 0.6505181868016299}}], 
+             
+             Line[{{3.43607121850475, 0.6505181868016299}, {3.619305888897465,
+               0.6329075831445204}}], 
+             
+             Line[{{4.47086789858909, 0.6329075831445204}, {4.697504774968941,
+               0.6505181868016299}}], 
+             
+             Line[{{5.399618989150627, 0.6505181868016299}, {
+              5.6990233828360894`, 0.6329075831445204}}], 
+             
+             Line[{{6.3716504808333525`, 0.6329075831445204}, {
+              6.741359556326819, 0.6505181868016299}}], 
+             
+             Line[{{7.332220884286661, 0.6505181868016299}, {
+              7.807108238502794, 0.6329075831445204}}], 
+             
+             Line[{{8.238709900902501, 0.6329075831445204}, {
+              8.826398625319202, 0.6505181868016299}}], 
+             
+             Line[{{9.220270180418776, 0.6505181868016299}, {
+              9.965945735093202, 0.6329075831445204}}], 
+             
+             Line[{{10.04225586892575, 0.6329075831445204}, {
+              10.96751937367897, 0.6505181868016299}}]}, 
+            "Charting`Private`Tag#1"]}}, <|
+         "HighlightElements" -> <|
+           "Label" -> {"XYLabel"}, "Ball" -> {"InterpolatedBall"}|>, 
+          "LayoutOptions" -> <|
+           "PanelPlotLayout" -> <||>, 
+            "PlotRange" -> {{0., 51.}, {0.6329075831445204, 
+             0.6505181868016299}}, 
+            "Frame" -> {{False, False}, {False, False}}, 
+            "AxesOrigin" -> {0., 0.6329075831445204}, 
+            "ImageSize" -> {360, 360/GoldenRatio}, "Axes" -> {True, True}, 
+            "LabelStyle" -> {}, "AspectRatio" -> GoldenRatio^(-1), 
+            "DefaultStyle" -> {
+              Directive[
+               PointSize[
+                Rational[1, 60]], 
+               RGBColor[0.24, 0.6, 0.8], 
+               AbsoluteThickness[2]]}, 
+            "HighlightLabelingFunctions" -> <|"CoordinatesToolOptions" -> ({
+                (Identity[#]& )[
+                 Part[#, 1]], 
+                (Identity[#]& )[
+                 Part[#, 2]]}& ), 
+              "ScalingFunctions" -> {{Identity, Identity}, {
+                Identity, Identity}}|>, "Primitives" -> {}, "GCFlag" -> 
+            False|>, 
+          "Meta" -> <|
+           "DefaultHighlight" -> {"Dynamic", None}, "Index" -> {}, "Function" -> 
+            ListLinePlot, "GroupHighlight" -> False|>|>]]& )[<|
+        "HighlightElements" -> <|
+          "Label" -> {"XYLabel"}, "Ball" -> {"InterpolatedBall"}|>, 
+         "LayoutOptions" -> <|
+          "PanelPlotLayout" -> <||>, 
+           "PlotRange" -> {{0., 51.}, {0.6329075831445204, 
+            0.6505181868016299}}, "Frame" -> {{False, False}, {False, False}},
+            "AxesOrigin" -> {0., 0.6329075831445204}, 
+           "ImageSize" -> {360, 360/GoldenRatio}, "Axes" -> {True, True}, 
+           "LabelStyle" -> {}, "AspectRatio" -> GoldenRatio^(-1), 
+           "DefaultStyle" -> {
+             Directive[
+              PointSize[
+               Rational[1, 60]], 
+              RGBColor[0.24, 0.6, 0.8], 
+              AbsoluteThickness[2]]}, 
+           "HighlightLabelingFunctions" -> <|"CoordinatesToolOptions" -> ({
+               (Identity[#]& )[
+                Part[#, 1]], 
+               (Identity[#]& )[
+                Part[#, 2]]}& ), 
+             "ScalingFunctions" -> {{Identity, Identity}, {
+               Identity, Identity}}|>, "Primitives" -> {}, "GCFlag" -> 
+           False|>, 
+         "Meta" -> <|
+          "DefaultHighlight" -> {"Dynamic", None}, "Index" -> {}, "Function" -> 
+           ListLinePlot, "GroupHighlight" -> False|>|>],
+       ImageSizeCache->{{4.503599627370496*^15, -4.503599627370496*^15}, {
+        4.503599627370496*^15, -4.503599627370496*^15}}],
+      Selectable->False]},
+    Annotation[{{{}, {}, 
+       Annotation[{
+         Hue[0.67, 0.6, 0.6], 
+         Directive[
+          PointSize[
+           Rational[1, 60]], 
+          RGBColor[0.24, 0.6, 0.8], 
+          AbsoluteThickness[2]], 
+         Line[CompressedData["
+1:eJxTTMoPSmViYGDQBGIQ7T6jUu6HiJrDvRaLFu6LT+wZwEDDQUvsRkxJFIyv
+5WArVDHv0V4YX8dhyY6NCw/mwfh6Diva/kq4r4PxDRy+3C+5OL8axjd0OB40
+wcV2CYxv5FDc9Z7zQjOMb+zwWvHw01NzYXwThxIVsS8cnTC+qcN7/1smK2bC
++GYOTT/P7onrgfHNHVQTns1inA7jWzhsfxiV09AH41s6sK2acddvKoxv5fBE
+tzP2bj+Mb+0gLLO12GIKjG/jsOlAxsQ9E2B8W4fopRGGbZNhfDuHvOspcd4T
+YXx7hynBDcIicHkHB5n8A3uXweQbHBwuzs1kPz0JJu/oUHVH0ewhXN7RYfJ9
+drc5cHknh+xdXAvZYPwGJ4dCS9HIOri8s0PgdcPJcnB5Zwfn2luG2XB5F4dD
+ZZHPdOHyLg7tDJvex8HlXR2K1WW2msPlXR1KptuIh8Pl3Ry2sPz8bQuXd3P4
+dfacYBBc3t3hxdMoBie4vLtDa4fCbT+4vIeDLEfLJBe4vIdD/p3ZZ3zg8p4O
+15bvMXeDy3s6BF1fVO0N5AMAyNzHaQ==
+          "]], 
+         Line[{{2.756488528129748, 0.6329075831445204}, {2.8285365177983524`, 
+          0.6505181868016299}}], 
+         Line[{{3.43607121850475, 0.6505181868016299}, {3.619305888897465, 
+          0.6329075831445204}}], 
+         Line[{{4.47086789858909, 0.6329075831445204}, {4.697504774968941, 
+          0.6505181868016299}}], 
+         Line[{{5.399618989150627, 0.6505181868016299}, {5.6990233828360894`, 
+          0.6329075831445204}}], 
+         Line[{{6.3716504808333525`, 0.6329075831445204}, {6.741359556326819, 
+          0.6505181868016299}}], 
+         Line[{{7.332220884286661, 0.6505181868016299}, {7.807108238502794, 
+          0.6329075831445204}}], 
+         Line[{{8.238709900902501, 0.6329075831445204}, {8.826398625319202, 
+          0.6505181868016299}}], 
+         Line[{{9.220270180418776, 0.6505181868016299}, {9.965945735093202, 
+          0.6329075831445204}}], 
+         Line[{{10.04225586892575, 0.6329075831445204}, {10.96751937367897, 
+          0.6505181868016299}}]}, "Charting`Private`Tag#1"]}}, <|
+     "HighlightElements" -> <|
+       "Label" -> {"XYLabel"}, "Ball" -> {"InterpolatedBall"}|>, 
+      "LayoutOptions" -> <|
+       "PanelPlotLayout" -> <||>, 
+        "PlotRange" -> {{0., 51.}, {0.6329075831445204, 0.6505181868016299}}, 
+        "Frame" -> {{False, False}, {False, False}}, 
+        "AxesOrigin" -> {0., 0.6329075831445204}, 
+        "ImageSize" -> {360, 360/GoldenRatio}, "Axes" -> {True, True}, 
+        "LabelStyle" -> {}, "AspectRatio" -> GoldenRatio^(-1), "DefaultStyle" -> {
+          Directive[
+           PointSize[
+            Rational[1, 60]], 
+           RGBColor[0.24, 0.6, 0.8], 
+           AbsoluteThickness[2]]}, 
+        "HighlightLabelingFunctions" -> <|"CoordinatesToolOptions" -> ({
+            (Identity[#]& )[
+             Part[#, 1]], 
+            (Identity[#]& )[
+             Part[#, 2]]}& ), 
+          "ScalingFunctions" -> {{Identity, Identity}, {
+            Identity, Identity}}|>, "Primitives" -> {}, "GCFlag" -> False|>, 
+      "Meta" -> <|
+       "DefaultHighlight" -> {"Dynamic", None}, "Index" -> {}, "Function" -> 
+        ListLinePlot, "GroupHighlight" -> False|>|>, 
+     "DynamicHighlight"]], {{}, {}}},
   AspectRatio->NCache[GoldenRatio^(-1), 0.6180339887498948],
   Axes->{True, True},
   AxesLabel->{None, None},
-  AxesOrigin->{0., 0},
+  AxesOrigin->{0., 0.6329075831445204},
   DefaultBaseStyle->{"PlotGraphics", "Graphics"},
   DisplayFunction->Identity,
   Frame->{{False, False}, {False, False}},
@@ -4226,16 +4437,93 @@ Cell[BoxData[
         (Identity[#]& )[
          Part[#, 2]]}& )}},
   PlotInteractivity:>True,
-  PlotRange->{{0., 1.}, {0, 0.4}},
+  PlotRange->{{0., 51.}, {0.6329075831445204, 0.6505181868016299}},
   PlotRangeClipping->True,
   PlotRangePadding->{{
      Scaled[0.02], 
      Scaled[0.02]}, {
-     Scaled[0.02], 
+     Scaled[0.05], 
      Scaled[0.05]}},
   Ticks->{Automatic, Automatic}]], "Output",
- CellChangeTimes->{{4.006852360947136*^9, 4.006852380527792*^9}},
- CellLabel->"Out[89]=",ExpressionUUID->"b1d1a378-73dd-124d-915e-769f6f1ca3df"]
+ CellChangeTimes->{{4.006852360947136*^9, 4.006852380527792*^9}, {
+   4.006852417722431*^9, 4.0068524239532776`*^9}, 4.006852640096861*^9, 
+   4.006852777150902*^9, {4.006852807587002*^9, 4.0068528161101627`*^9}},
+ CellLabel->
+  "Out[101]=",ExpressionUUID->"cbb3421d-0841-b141-854a-3f1d143a4775"]
+}, Open  ]],
+
+Cell[BoxData[
+ RowBox[{"Clear", "[", "r", "]"}]], "Input",
+ CellChangeTimes->{{4.0068528403870506`*^9, 4.006852842888502*^9}},
+ CellLabel->
+  "In[103]:=",ExpressionUUID->"083fafa5-96b2-3243-8f75-fd5ae63aae8a"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Manipulate", "[", 
+  RowBox[{
+   RowBox[{"ListLinePlot", "[", 
+    RowBox[{
+     RowBox[{"NestList", "[", 
+      RowBox[{
+       RowBox[{"x", "|->", 
+        RowBox[{"r", " ", "x", " ", 
+         RowBox[{"(", 
+          RowBox[{"1", "-", "x"}], ")"}]}]}], ",", "0.2", ",", "50"}], "]"}], 
+     ",", " ", 
+     RowBox[{"PlotRange", "->", 
+      RowBox[{"{", 
+       RowBox[{"0", ",", "1"}], "}"}]}]}], "]"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"r", ",", "2.5", ",", "4"}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{4.006852476551506*^9, 4.0068525144066696`*^9}, {
+   4.00685258099926*^9, 4.0068526026496353`*^9}, 4.0068528228171024`*^9, {
+   4.0068528650836353`*^9, 4.0068530042386074`*^9}},
+ CellLabel->
+  "In[108]:=",ExpressionUUID->"824dfd85-742a-474d-b14f-b9d6d1b8d4c3"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`r$$ = 3.096, Typeset`show$$ = True, 
+    Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"untitled\"", Typeset`specs$$ = {{
+      Hold[$CellContext`r$$], 2.5, 4, ControlType -> Manipulator}}, 
+    Typeset`size$$ = {360., {115.22700359298122`, 120.95893739697729`}}, 
+    Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, "Variables" :> {$CellContext`r$$ = 2.5}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> ListLinePlot[
+        NestList[
+         Function[$CellContext`x$, $CellContext`r$$ $CellContext`x$ (
+           1 - $CellContext`x$)], 0.2, 50], PlotRange -> {0, 1}], 
+      "Specifications" :> {{$CellContext`r$$, 2.5, 4}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{402.6, {158.08784343673122`, 163.8197772407273}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{{4.0068528234463806`*^9, 4.006852846527914*^9}, 
+   4.006852880523384*^9, {4.006852938474045*^9, 4.006852960625736*^9}, 
+   4.006853004988209*^9},
+ CellLabel->
+  "Out[108]=",ExpressionUUID->"c807b545-2458-5047-b174-24ea24eeb169"]
 }, Open  ]]
 }, Open  ]],
 
@@ -4476,30 +4764,35 @@ Cell[102973, 2262, 102679, 1685, 324, "Output",ExpressionUUID->"e9722cbe-6929-4d
 }, Open  ]],
 Cell[CellGroupData[{
 Cell[205689, 3952, 614, 16, 28, "Input",ExpressionUUID->"7b0f3d00-9692-e349-9b61-167190b7ac45"],
-Cell[206306, 3970, 1945, 38, 415, "Output",ExpressionUUID->"95966999-6e1f-cf4b-8d90-ebb35cb67a77"]
+Cell[206306, 3970, 1949, 38, 415, "Output",ExpressionUUID->"95966999-6e1f-cf4b-8d90-ebb35cb67a77"]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[208300, 4014, 86, 0, 66, "Section",ExpressionUUID->"14a56e89-4b77-4ab0-a626-bf8ad36d04ed"],
+Cell[208304, 4014, 86, 0, 66, "Section",ExpressionUUID->"14a56e89-4b77-4ab0-a626-bf8ad36d04ed"],
 Cell[CellGroupData[{
-Cell[208411, 4018, 86, 0, 53, "Subsection",ExpressionUUID->"54ee9802-0bba-4cfa-8914-014ef63f0904"],
-Cell[208500, 4020, 2698, 87, 164, "Text",ExpressionUUID->"de8cd666-6c7b-45cd-ba74-0649fa148e2d"],
-Cell[211201, 4109, 184, 3, 28, "Input",ExpressionUUID->"ffb9af9f-58bb-4911-b796-aca20671db83"],
+Cell[208415, 4018, 86, 0, 53, "Subsection",ExpressionUUID->"54ee9802-0bba-4cfa-8914-014ef63f0904"],
+Cell[208504, 4020, 2698, 87, 164, "Text",ExpressionUUID->"de8cd666-6c7b-45cd-ba74-0649fa148e2d"],
+Cell[211205, 4109, 184, 3, 28, "Input",ExpressionUUID->"ffb9af9f-58bb-4911-b796-aca20671db83"],
 Cell[CellGroupData[{
-Cell[211410, 4116, 200, 3, 28, "Input",ExpressionUUID->"d7d2cb61-f506-fa42-b028-064eac0c6236"],
-Cell[211613, 4121, 154, 2, 32, "Output",ExpressionUUID->"682cbca2-b802-df4d-87e8-dce6420cd661"]
+Cell[211414, 4116, 200, 3, 28, "Input",ExpressionUUID->"d7d2cb61-f506-fa42-b028-064eac0c6236"],
+Cell[211617, 4121, 154, 2, 32, "Output",ExpressionUUID->"682cbca2-b802-df4d-87e8-dce6420cd661"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[211804, 4128, 535, 14, 28, "Input",ExpressionUUID->"d492a257-46b1-cb4e-af06-0283fa4eb2a5"],
-Cell[212342, 4144, 3397, 93, 243, "Output",ExpressionUUID->"b1d1a378-73dd-124d-915e-769f6f1ca3df"]
+Cell[211808, 4128, 609, 14, 28, "Input",ExpressionUUID->"d492a257-46b1-cb4e-af06-0283fa4eb2a5"],
+Cell[212420, 4144, 13606, 307, 230, "Output",ExpressionUUID->"cbb3421d-0841-b141-854a-3f1d143a4775"]
+}, Open  ]],
+Cell[226041, 4454, 209, 4, 28, "Input",ExpressionUUID->"083fafa5-96b2-3243-8f75-fd5ae63aae8a"],
+Cell[CellGroupData[{
+Cell[226275, 4462, 801, 21, 28, "Input",ExpressionUUID->"824dfd85-742a-474d-b14f-b9d6d1b8d4c3"],
+Cell[227079, 4485, 2042, 40, 338, "Output",ExpressionUUID->"c807b545-2458-5047-b174-24ea24eeb169"]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[215788, 4243, 86, 0, 53, "Subsection",ExpressionUUID->"2a265bf7-514b-499b-aad5-422f5169f22c"],
-Cell[215877, 4245, 1773, 63, 99, "Text",ExpressionUUID->"85340579-6442-4f09-bd4c-4341679264ee"],
-Cell[217653, 4310, 184, 3, 28, "Input",ExpressionUUID->"8744511e-6218-47b8-a66e-7e956e483d62"],
-Cell[217840, 4315, 307, 7, 28, "Input",ExpressionUUID->"3d11353d-7c83-994f-a349-79f4c386f231"],
-Cell[218150, 4324, 304, 7, 28, "Input",ExpressionUUID->"0d6bdfe3-e9bd-0c4a-a265-67cc80b8de0c"]
+Cell[229170, 4531, 86, 0, 53, "Subsection",ExpressionUUID->"2a265bf7-514b-499b-aad5-422f5169f22c"],
+Cell[229259, 4533, 1773, 63, 99, "Text",ExpressionUUID->"85340579-6442-4f09-bd4c-4341679264ee"],
+Cell[231035, 4598, 184, 3, 28, "Input",ExpressionUUID->"8744511e-6218-47b8-a66e-7e956e483d62"],
+Cell[231222, 4603, 307, 7, 28, "Input",ExpressionUUID->"3d11353d-7c83-994f-a349-79f4c386f231"],
+Cell[231532, 4612, 304, 7, 28, "Input",ExpressionUUID->"0d6bdfe3-e9bd-0c4a-a265-67cc80b8de0c"]
 }, Open  ]]
 }, Open  ]]
 }, Open  ]]
